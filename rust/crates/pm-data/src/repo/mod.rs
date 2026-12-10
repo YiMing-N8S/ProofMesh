@@ -4,6 +4,7 @@ mod capacity;
 mod cluster;
 mod contribution;
 mod nodes;
+mod planner;
 mod rows;
 mod tasks;
 mod telemetry;
@@ -13,6 +14,7 @@ use crate::{notify::QUEUE_NOTIFY_CHANNEL, DataError, PgPoolHandle, SystemReposit
 pub use auth::AuthRepository;
 pub use cluster::ClusterRepository;
 pub use nodes::NodeWriteRepository;
+pub use planner::{PgRuntimeSettingsRepository, PlannerWriteRepository};
 use pm_domain::*;
 use rows::DecodeRow;
 use sqlx::{postgres::PgArguments, query::Query, PgConnection, Postgres};

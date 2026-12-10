@@ -10,11 +10,13 @@
 pub mod auth;
 pub mod live;
 pub mod mcp;
+pub mod planner;
 pub mod verifier;
 pub mod workbench;
 pub use auth::AuthService;
 pub use live::LiveService;
 pub use mcp::McpService;
+pub use planner::{PlannerWriteService, RuntimeSettingsService};
 pub use verifier::VerifierService;
 pub use workbench::WorkbenchService;
 
