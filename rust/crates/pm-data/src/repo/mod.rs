@@ -14,7 +14,7 @@ use crate::{notify::QUEUE_NOTIFY_CHANNEL, DataError, PgPoolHandle, SystemReposit
 pub use auth::AuthRepository;
 pub use cluster::ClusterRepository;
 pub use nodes::NodeWriteRepository;
-pub use planner::{PgRuntimeSettingsRepository, PlannerWriteRepository};
+pub use planner::{PlannerWriteRepository, RuntimeSettingsRepository};
 use pm_domain::*;
 use rows::DecodeRow;
 use sqlx::{postgres::PgArguments, query::Query, PgConnection, Postgres};
